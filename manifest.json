@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "ClayMate Lite",
+  "version": "1.0.0",
+  "description": "Copy and paste Clay table schemas between tables - Lite version",
+  "permissions": [
+    "activeTab",
+    "clipboardWrite",
+    "clipboardRead"
+  ],
+  "host_permissions": [
+    "https://*.clay.com/*"
+  ],
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://app.clay.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "ClayMate Lite",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["icon.png"],
+      "matches": ["https://app.clay.com/*"]
+    }
+  ]
+}
