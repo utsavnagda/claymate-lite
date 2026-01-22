@@ -6,7 +6,7 @@ Copy and paste Clay table schemas between tables.
 
 **1. Clone the repository:**
 ```bash
-git clone https://github.com/gtmbase/claymate-lite.git ~/claymate-lite
+git clone https://github.com/GTM-Base/claymate-lite.git ~/claymate-lite
 ```
 
 **2. Open Chrome Extensions:**
@@ -65,17 +65,7 @@ Column references use `{{@Column Name}}` syntax which gets resolved automaticall
 
 ## Using with Claude
 
-The `.claude/SKILL.md` file teaches Claude how to generate schemas compatible with ClayMate Lite.
-
-**Example prompt:**
-```
-Read the .claude/SKILL.md file and create a Clay schema that:
-- Takes a domain as input
-- Enriches the company with Apollo
-- Extracts company name, industry, and employee count
-```
-
-Claude will output a JSON schema you can paste directly into ClayMate Lite.
+The `.claude/CLAUDE.md` file outlines the schema format. You can ask Claude to help generate schemas compatible with ClayMate Lite.
 
 ---
 
@@ -105,7 +95,7 @@ Then refresh the extension in `chrome://extensions` (click the refresh icon).
 - Verify the JSON is valid
 
 **Need help?**
-- Open an issue at [github.com/gtmbase/claymate-lite](https://github.com/gtmbase/claymate-lite/issues)
+- Open an issue at [github.com/GTM-Base/claymate-lite](https://github.com/GTM-Base/claymate-lite/issues)
 
 ---
 
